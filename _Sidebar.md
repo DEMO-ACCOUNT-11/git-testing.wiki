@@ -1,1 +1,1 @@
-new page side bar
+side bar
